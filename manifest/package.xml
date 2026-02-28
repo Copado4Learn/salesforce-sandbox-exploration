@@ -24,5 +24,9 @@
     <members>Admin</members> 
     <name>Profile</name>
     </types>
+    <types>
+    <members>Account_Record_Page</members> 
+    <name>FlexiPage</name>
+    </types>
     <version>60.0</version>
 </Package>
