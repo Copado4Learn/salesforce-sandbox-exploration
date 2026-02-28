@@ -2,7 +2,7 @@
 <RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Trade_Customer</fullName>
     <active>true</active>
-    <compactLayoutAssignment>CRV_Quick_View</compactLayoutAssignment>
+    <compactLayoutAssignment>Puchul_View</compactLayoutAssignment>
     <description>Use for Trade Customer</description>
     <label>Trade Customer</label>
     <picklistValues>

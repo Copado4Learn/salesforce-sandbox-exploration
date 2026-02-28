@@ -2,7 +2,7 @@
 <RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Direct_Customer</fullName>
     <active>true</active>
-    <compactLayoutAssignment>CRV_Quick_View</compactLayoutAssignment>
+    <compactLayoutAssignment>Puchul_View</compactLayoutAssignment>
     <description>For use with Direct Customers</description>
     <label>Direct Customer</label>
     <picklistValues>
