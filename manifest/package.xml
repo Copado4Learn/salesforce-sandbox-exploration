@@ -9,6 +9,10 @@
         <name>Layout</name>
     </types>
     <types>
+        <members>Lead-Lead Layout</members>
+        <name>Layout</name>
+    </types>
+    <types>
     <members>Account.CRV_Quick_View</members>
     <name>CompactLayout</name>
     </types>
@@ -28,5 +32,9 @@
     <members>Account_Record_Page</members> 
     <name>FlexiPage</name>
     </types>
-    <version>60.0</version>
+    <types>
+        <members>Lead_Record_Page</members> 
+        <name>FlexiPage</name>
+    </types>
+    <version>65.0</version>
 </Package>
